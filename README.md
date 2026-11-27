@@ -21,6 +21,7 @@ Teknik destek, sistem ve ağ yönetimi alanında çalışıyorum; uzun vadede SO
 
 | Repo | İçerik |
 |---|---|
+| [berber-randevu](https://github.com/emrullahkapucu/berber-randevu) | Berber dükkânları için randevu, kasa ve veresiye uygulaması: Supabase, satır bazlı yetki (RLS), bcrypt PIN, Web Push bildirimleri, Türkçe sesli komut |
 | [Yavuzlar-Go-Baslangic](https://github.com/emrullahkapucu/Yavuzlar-Go-Baslangic) | Yavuzlar takımı Go görevleri: deneme sınırlı ve log tutan kullanıcı giriş sistemi, hesap makinesi |
 | [Yavuzlar-PHP](https://github.com/emrullahkapucu/Yavuzlar-PHP) | Yavuzlar takımı haftalık web görevleri: PHP ve MySQL ile üyelikli yapılacaklar listesi |
 | [Yavuzlar-Frontend](https://github.com/emrullahkapucu/Yavuzlar-Frontend) | Yavuzlar Frontend birimi görevi: tarayıcıda çalışan Adam Asmaca oyunu |
